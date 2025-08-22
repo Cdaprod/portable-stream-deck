@@ -1,0 +1,1 @@
+This repository is to be built as a self contained solution for running a stream-deck with a built-in raspberry pi (zero w 2 preferably with ETH/F-USB hat & battery) as a device hub that can hot swap between into a host computers.
